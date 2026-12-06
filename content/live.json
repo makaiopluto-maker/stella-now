@@ -1,8 +1,8 @@
 {
   "yuni": {
-    "live": false,
-    "viewers": 0,
-    "openDate": null
+    "live": true,
+    "viewers": 8865,
+    "openDate": "2026-12-06 11:05:22"
   },
   "huya": {
     "live": false,
