@@ -1,13 +1,13 @@
 {
   "yuni": {
-    "live": true,
-    "viewers": 2988,
-    "openDate": "2026-12-12 16:02:09"
+    "live": false,
+    "viewers": 0,
+    "openDate": null
   },
   "huya": {
-    "live": true,
-    "viewers": 2978,
-    "openDate": "2026-12-12 15:32:52"
+    "live": false,
+    "viewers": 0,
+    "openDate": null
   },
   "hina": {
     "live": false,
@@ -45,14 +45,14 @@
     "openDate": null
   },
   "riko": {
-    "live": true,
-    "viewers": 10791,
-    "openDate": "2026-12-12 15:32:34"
+    "live": false,
+    "viewers": 0,
+    "openDate": null
   },
   "toa": {
-    "live": true,
-    "viewers": 4640,
-    "openDate": "2026-12-12 15:20:42"
+    "live": false,
+    "viewers": 0,
+    "openDate": null
   },
   "rang": {
     "live": false,
