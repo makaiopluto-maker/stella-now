@@ -1,13 +1,13 @@
 {
   "yuni": {
+    "live": true,
+    "viewers": 3729,
+    "openDate": "2026-12-14 21:00:12"
+  },
+  "huya": {
     "live": false,
     "viewers": 0,
     "openDate": null
-  },
-  "huya": {
-    "live": true,
-    "viewers": 4195,
-    "openDate": "2026-12-14 11:55:07"
   },
   "hina": {
     "live": false,
