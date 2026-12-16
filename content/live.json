@@ -15,9 +15,9 @@
     "openDate": null
   },
   "mashiro": {
-    "live": true,
-    "viewers": 1011,
-    "openDate": "2026-12-16 16:22:18"
+    "live": false,
+    "viewers": 0,
+    "openDate": null
   },
   "lize": {
     "live": false,
@@ -45,19 +45,19 @@
     "openDate": null
   },
   "riko": {
+    "live": true,
+    "viewers": 4049,
+    "openDate": "2026-12-16 18:03:47"
+  },
+  "toa": {
     "live": false,
     "viewers": 0,
     "openDate": null
   },
-  "toa": {
-    "live": true,
-    "viewers": 4185,
-    "openDate": "2026-12-16 15:21:51"
-  },
   "rang": {
-    "live": true,
-    "viewers": 2905,
-    "openDate": "2026-12-16 15:29:54"
+    "live": false,
+    "viewers": 0,
+    "openDate": null
   },
   "hiyori": {
     "live": false,
