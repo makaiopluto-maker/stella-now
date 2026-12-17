@@ -15,9 +15,9 @@
     "openDate": null
   },
   "mashiro": {
-    "live": false,
-    "viewers": 0,
-    "openDate": null
+    "live": true,
+    "viewers": 2687,
+    "openDate": "2026-12-17 14:49:57"
   },
   "lize": {
     "live": false,
