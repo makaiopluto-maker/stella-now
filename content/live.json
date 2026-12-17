@@ -45,9 +45,9 @@
     "openDate": null
   },
   "riko": {
-    "live": true,
-    "viewers": 4049,
-    "openDate": "2026-12-16 18:03:47"
+    "live": false,
+    "viewers": 0,
+    "openDate": null
   },
   "toa": {
     "live": false,
