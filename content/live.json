@@ -40,14 +40,14 @@
     "openDate": null
   },
   "nana": {
-    "live": false,
-    "viewers": 0,
-    "openDate": null
+    "live": true,
+    "viewers": 7855,
+    "openDate": "2026-12-18 14:30:45"
   },
   "riko": {
-    "live": false,
-    "viewers": 0,
-    "openDate": null
+    "live": true,
+    "viewers": 2005,
+    "openDate": "2026-12-18 16:03:45"
   },
   "toa": {
     "live": false,
