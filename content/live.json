@@ -50,23 +50,23 @@
     "openDate": null
   },
   "toa": {
-    "live": false,
-    "viewers": 0,
-    "openDate": null
+    "live": true,
+    "viewers": 4320,
+    "openDate": "2026-12-19 16:23:02"
   },
   "rang": {
-    "live": true,
-    "viewers": 10247,
-    "openDate": "2026-12-18 16:30:35"
+    "live": false,
+    "viewers": 0,
+    "openDate": null
   },
   "hiyori": {
-    "live": false,
-    "viewers": 0,
-    "openDate": null
+    "live": true,
+    "viewers": 12773,
+    "openDate": "2026-12-19 20:00:33"
   },
   "mary": {
-    "live": false,
-    "viewers": 0,
-    "openDate": null
+    "live": true,
+    "viewers": 6448,
+    "openDate": "2026-12-19 16:36:35"
   }
 }
