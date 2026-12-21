@@ -5,9 +5,9 @@
     "openDate": null
   },
   "huya": {
-    "live": false,
-    "viewers": 0,
-    "openDate": null
+    "live": true,
+    "viewers": 2382,
+    "openDate": "2026-12-21 19:22:43"
   },
   "hina": {
     "live": false,
@@ -20,24 +20,24 @@
     "openDate": null
   },
   "lize": {
-    "live": false,
-    "viewers": 0,
-    "openDate": null
+    "live": true,
+    "viewers": 2122,
+    "openDate": "2026-12-21 19:21:40"
   },
   "tabi": {
-    "live": false,
-    "viewers": 0,
-    "openDate": null
+    "live": true,
+    "viewers": 4027,
+    "openDate": "2026-12-21 18:01:03"
   },
   "shibuki": {
-    "live": false,
-    "viewers": 0,
-    "openDate": null
+    "live": true,
+    "viewers": 7176,
+    "openDate": "2026-12-21 20:01:09"
   },
   "rin": {
-    "live": false,
-    "viewers": 0,
-    "openDate": null
+    "live": true,
+    "viewers": 2798,
+    "openDate": "2026-12-21 21:00:31"
   },
   "nana": {
     "live": false,
@@ -45,9 +45,9 @@
     "openDate": null
   },
   "riko": {
-    "live": false,
-    "viewers": 0,
-    "openDate": null
+    "live": true,
+    "viewers": 3370,
+    "openDate": "2026-12-21 15:53:35"
   },
   "toa": {
     "live": false,
@@ -60,13 +60,13 @@
     "openDate": null
   },
   "hiyori": {
-    "live": false,
-    "viewers": 0,
-    "openDate": null
+    "live": true,
+    "viewers": 8929,
+    "openDate": "2026-12-21 20:30:37"
   },
   "mary": {
-    "live": false,
-    "viewers": 0,
-    "openDate": null
+    "live": true,
+    "viewers": 4002,
+    "openDate": "2026-12-21 17:27:43"
   }
 }
