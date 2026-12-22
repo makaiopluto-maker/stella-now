@@ -55,14 +55,14 @@
     "openDate": null
   },
   "rang": {
-    "live": true,
-    "viewers": 2662,
-    "openDate": "2026-12-22 20:00:14"
+    "live": false,
+    "viewers": 0,
+    "openDate": null
   },
   "hiyori": {
-    "live": true,
-    "viewers": 8790,
-    "openDate": "2026-12-22 21:30:35"
+    "live": false,
+    "viewers": 0,
+    "openDate": null
   },
   "mary": {
     "live": false,
