@@ -1,5 +1,44 @@
 [
   {
+    "id": "-ZzdM-prO8w",
+    "title": "10,000Hoursㅣ아라하시 타비 Cover",
+    "memberSlug": "tabi",
+    "kind": "cover",
+    "platform": "youtube",
+    "href": "https://www.youtube.com/watch?v=-ZzdM-prO8w",
+    "thumb": "https://i.ytimg.com/vi/-ZzdM-prO8w/hqdefault.jpg",
+    "date": "12월 25일",
+    "createdAt": "2026-12-24T15:21:29+00:00",
+    "viewCount": 0,
+    "likeCount": 65
+  },
+  {
+    "id": "9FNFLI3izMo",
+    "title": "Santa Tell Me [Ariana Grande] / 하나코 나나 COVER",
+    "memberSlug": "nana",
+    "kind": "cover",
+    "platform": "youtube",
+    "href": "https://www.youtube.com/watch?v=9FNFLI3izMo",
+    "thumb": "https://i.ytimg.com/vi/9FNFLI3izMo/hqdefault.jpg",
+    "date": "12월 24일",
+    "createdAt": "2026-12-24T12:00:09+00:00",
+    "viewCount": null,
+    "likeCount": null
+  },
+  {
+    "id": "vxcPsriAAj0",
+    "title": "깜빡임 [瞬き, back number] / 유즈하 리코 Yuzuha Riko cover",
+    "memberSlug": "riko",
+    "kind": "cover",
+    "platform": "youtube",
+    "href": "https://www.youtube.com/watch?v=vxcPsriAAj0",
+    "thumb": "https://i.ytimg.com/vi/vxcPsriAAj0/hqdefault.jpg",
+    "date": "12월 24일",
+    "createdAt": "2026-12-24T09:00:07+00:00",
+    "viewCount": null,
+    "likeCount": null
+  },
+  {
     "id": "vPYXOD9Q-Ek",
     "title": "생명의 꽃 [아주르 프로밀리아 OST / 미나모토 치요]ㅣ아카네 리제(Akane Lize)【COVER】",
     "memberSlug": "lize",
@@ -24,6 +63,17 @@
     "createdAt": "2026-12-21T09:00:09+00:00",
     "viewCount": null,
     "likeCount": null
+  },
+  {
+    "id": "7wt00EBxva2M5cp0ezFA3g",
+    "title": "FANFARE!",
+    "memberSlug": "stellive",
+    "kind": "original",
+    "platform": "spotify",
+    "href": "https://open.spotify.com/track/7wt00EBxva2M5cp0ezFA3g",
+    "thumb": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e026d3600f5ec0583d6e45a0788",
+    "date": "12월 21일",
+    "createdAt": "2026-12-21T00:00:00Z"
   },
   {
     "id": "FyfWg4CLLJE",
@@ -136,7 +186,7 @@
     "kind": "original",
     "platform": "spotify",
     "href": "https://open.spotify.com/track/3WW1T1etfqZN7TkhdUIycw",
-    "thumb": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02a6afe798962b496d2a52fe9a",
+    "thumb": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02a6afe798962b496d2a52fe9a",
     "date": "11월 20일",
     "createdAt": "2026-11-20T00:00:00Z"
   },
@@ -264,7 +314,7 @@
     "kind": "original",
     "platform": "spotify",
     "href": "https://open.spotify.com/track/23XOuHfU8LmYcYIun8Exm1",
-    "thumb": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02cc2df6a58684a8000f1aaa4d",
+    "thumb": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02cc2df6a58684a8000f1aaa4d",
     "date": "10월 20일",
     "createdAt": "2026-10-20T00:00:00Z"
   },
@@ -351,7 +401,7 @@
     "kind": "original",
     "platform": "spotify",
     "href": "https://open.spotify.com/track/3OGDKKWYZidsjnL84PX4tc",
-    "thumb": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02f6e2bc933a07c295342f802e",
+    "thumb": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02f6e2bc933a07c295342f802e",
     "date": "7월 27일",
     "createdAt": "2026-07-27T00:00:00Z"
   },
@@ -362,7 +412,7 @@
     "kind": "original",
     "platform": "spotify",
     "href": "https://open.spotify.com/track/0alA0ddgv3RJ4O1QBEIwDr",
-    "thumb": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02f6e2bc933a07c295342f802e",
+    "thumb": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02f6e2bc933a07c295342f802e",
     "date": "7월 27일",
     "createdAt": "2026-07-27T00:00:00Z"
   },
@@ -406,7 +456,7 @@
     "kind": "original",
     "platform": "spotify",
     "href": "https://open.spotify.com/track/3Qmf8DvwjYZgS4dMet2NEq",
-    "thumb": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02e27c8e30bbed30dfa3def94b",
+    "thumb": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02e27c8e30bbed30dfa3def94b",
     "date": "5월 8일",
     "createdAt": "2026-05-08T00:00:00Z"
   },
@@ -417,7 +467,7 @@
     "kind": "original",
     "platform": "spotify",
     "href": "https://open.spotify.com/track/6isZUHOU5F9o8Db60mfWye",
-    "thumb": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02e27c8e30bbed30dfa3def94b",
+    "thumb": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02e27c8e30bbed30dfa3def94b",
     "date": "5월 8일",
     "createdAt": "2026-05-08T00:00:00Z"
   },
@@ -527,7 +577,7 @@
     "kind": "original",
     "platform": "spotify",
     "href": "https://open.spotify.com/track/147qqTWXHU8va2JA5dlXgt",
-    "thumb": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0239b701d69189d8e15528063c",
+    "thumb": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0239b701d69189d8e15528063c",
     "date": "8월 24일",
     "createdAt": "2024-08-24T00:00:00Z"
   },
@@ -538,7 +588,7 @@
     "kind": "original",
     "platform": "spotify",
     "href": "https://open.spotify.com/track/4kOakG2UbtKwq3xI5FN9RH",
-    "thumb": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02937200d5d3961c7a9da93a90",
+    "thumb": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02937200d5d3961c7a9da93a90",
     "date": "7월 25일",
     "createdAt": "2024-07-25T00:00:00Z"
   },
@@ -593,7 +643,7 @@
     "kind": "original",
     "platform": "spotify",
     "href": "https://open.spotify.com/track/6N7m4qmrCGbMQG9bhsPqFx",
-    "thumb": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02fc2587aa6fe8fcf9e2dc67ff",
+    "thumb": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02fc2587aa6fe8fcf9e2dc67ff",
     "date": "4월 30일",
     "createdAt": "2024-04-30T00:00:00Z"
   },
@@ -604,7 +654,7 @@
     "kind": "original",
     "platform": "spotify",
     "href": "https://open.spotify.com/track/3EU5QP69Gre9NfOakYMJvn",
-    "thumb": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e020d6f5602730a96c46d555d62",
+    "thumb": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e020d6f5602730a96c46d555d62",
     "date": "4월 21일",
     "createdAt": "2024-04-21T00:00:00Z"
   },
@@ -626,7 +676,7 @@
     "kind": "original",
     "platform": "spotify",
     "href": "https://open.spotify.com/track/2H9szSLdaPSWGvg4nDqiF3",
-    "thumb": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0245030bd24cea162a37a54225",
+    "thumb": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0245030bd24cea162a37a54225",
     "date": "2월 21일",
     "createdAt": "2024-02-21T00:00:00Z"
   },
@@ -637,7 +687,7 @@
     "kind": "original",
     "platform": "spotify",
     "href": "https://open.spotify.com/track/0Vf5OuRpykGZsHUelJCc5V",
-    "thumb": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0245030bd24cea162a37a54225",
+    "thumb": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0245030bd24cea162a37a54225",
     "date": "2월 21일",
     "createdAt": "2024-02-21T00:00:00Z"
   },
@@ -670,7 +720,7 @@
     "kind": "original",
     "platform": "spotify",
     "href": "https://open.spotify.com/track/0Wv1QGqT3QKyICNYk2i0mV",
-    "thumb": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0269a0b8d05facfd3c9343a11d",
+    "thumb": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0269a0b8d05facfd3c9343a11d",
     "date": "7월 20일",
     "createdAt": "2023-07-20T00:00:00Z"
   },
@@ -681,7 +731,7 @@
     "kind": "original",
     "platform": "spotify",
     "href": "https://open.spotify.com/track/1JJwRy1BpK6SFvd1InC6xt",
-    "thumb": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02b16c753738604f58b2f7523d",
+    "thumb": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02b16c753738604f58b2f7523d",
     "date": "5월 26일",
     "createdAt": "2023-05-26T00:00:00Z"
   },
@@ -747,8 +797,8 @@
     "thumb": "https://i.ytimg.com/vi/8shKFjkHabo/hqdefault.jpg",
     "date": "",
     "createdAt": null,
-    "viewCount": 747549,
-    "likeCount": 14692
+    "viewCount": 768308,
+    "likeCount": 14773
   },
   {
     "id": "JsnnXkxNGQU",
