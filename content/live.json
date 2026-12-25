@@ -25,13 +25,13 @@
     "openDate": null
   },
   "tabi": {
-    "live": false,
-    "viewers": 0,
-    "openDate": null
+    "live": true,
+    "viewers": 6707,
+    "openDate": "2026-12-25 14:37:09"
   },
   "shibuki": {
     "live": true,
-    "viewers": 10083,
+    "viewers": 15310,
     "openDate": "2026-12-24 18:00:55"
   },
   "rin": {
@@ -50,9 +50,9 @@
     "openDate": null
   },
   "toa": {
-    "live": false,
-    "viewers": 0,
-    "openDate": null
+    "live": true,
+    "viewers": 2094,
+    "openDate": "2026-12-25 16:25:20"
   },
   "rang": {
     "live": false,
