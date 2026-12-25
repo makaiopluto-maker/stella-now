@@ -1,33 +1,33 @@
 {
   "yuni": {
     "live": true,
-    "viewers": 1816,
-    "openDate": "2026-12-25 18:35:58"
+    "viewers": 2811,
+    "openDate": "2026-12-26 04:55:11"
   },
   "huya": {
-    "live": true,
-    "viewers": 2727,
-    "openDate": "2026-12-25 18:30:34"
+    "live": false,
+    "viewers": 0,
+    "openDate": null
   },
   "hina": {
-    "live": true,
-    "viewers": 2562,
-    "openDate": "2026-12-25 17:35:03"
+    "live": false,
+    "viewers": 0,
+    "openDate": null
   },
   "mashiro": {
-    "live": true,
-    "viewers": 1964,
-    "openDate": "2026-12-25 16:50:29"
+    "live": false,
+    "viewers": 0,
+    "openDate": null
   },
   "lize": {
-    "live": true,
-    "viewers": 3129,
-    "openDate": "2026-12-25 18:33:24"
+    "live": false,
+    "viewers": 0,
+    "openDate": null
   },
   "tabi": {
-    "live": true,
-    "viewers": 4359,
-    "openDate": "2026-12-25 14:37:09"
+    "live": false,
+    "viewers": 0,
+    "openDate": null
   },
   "shibuki": {
     "live": false,
@@ -35,14 +35,14 @@
     "openDate": null
   },
   "rin": {
-    "live": true,
-    "viewers": 3536,
-    "openDate": "2026-12-25 18:39:13"
+    "live": false,
+    "viewers": 0,
+    "openDate": null
   },
   "nana": {
-    "live": true,
-    "viewers": 2697,
-    "openDate": "2026-12-25 18:03:01"
+    "live": false,
+    "viewers": 0,
+    "openDate": null
   },
   "riko": {
     "live": false,
@@ -50,23 +50,23 @@
     "openDate": null
   },
   "toa": {
-    "live": true,
-    "viewers": 2537,
-    "openDate": "2026-12-25 16:25:20"
+    "live": false,
+    "viewers": 0,
+    "openDate": null
   },
   "rang": {
-    "live": true,
-    "viewers": 2108,
-    "openDate": "2026-12-25 17:30:11"
+    "live": false,
+    "viewers": 0,
+    "openDate": null
   },
   "hiyori": {
     "live": true,
-    "viewers": 10167,
+    "viewers": 9364,
     "openDate": "2026-12-25 18:29:37"
   },
   "mary": {
-    "live": true,
-    "viewers": 5244,
-    "openDate": "2026-12-25 16:59:00"
+    "live": false,
+    "viewers": 0,
+    "openDate": null
   }
 }
