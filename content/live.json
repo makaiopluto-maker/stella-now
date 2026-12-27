@@ -5,9 +5,9 @@
     "openDate": null
   },
   "huya": {
-    "live": false,
-    "viewers": 0,
-    "openDate": null
+    "live": true,
+    "viewers": 2061,
+    "openDate": "2026-12-27 16:34:43"
   },
   "hina": {
     "live": false,
@@ -45,9 +45,9 @@
     "openDate": null
   },
   "riko": {
-    "live": false,
-    "viewers": 0,
-    "openDate": null
+    "live": true,
+    "viewers": 6437,
+    "openDate": "2026-12-27 16:01:31"
   },
   "toa": {
     "live": false,
