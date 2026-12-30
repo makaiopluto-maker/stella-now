@@ -1,7 +1,7 @@
 {
   "yuni": {
     "live": true,
-    "viewers": 4669,
+    "viewers": 7971,
     "openDate": "2026-12-30 00:51:14"
   },
   "huya": {
@@ -60,9 +60,9 @@
     "openDate": null
   },
   "hiyori": {
-    "live": true,
-    "viewers": 8572,
-    "openDate": "2026-12-29 21:00:46"
+    "live": false,
+    "viewers": 0,
+    "openDate": null
   },
   "mary": {
     "live": false,
