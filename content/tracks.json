@@ -1,5 +1,18 @@
 [
   {
+    "id": "bgUIxaeJGws",
+    "title": "비밀의 화원 [Secret Garden / 아이유] l 사키하네 후야(Sakihane Huya) Cover",
+    "memberSlug": "huya",
+    "kind": "cover",
+    "platform": "youtube",
+    "href": "https://www.youtube.com/watch?v=bgUIxaeJGws",
+    "thumb": "https://i.ytimg.com/vi/bgUIxaeJGws/hqdefault.jpg",
+    "date": "12월 30일",
+    "createdAt": "2026-12-30T09:45:07+00:00",
+    "viewCount": null,
+    "likeCount": null
+  },
+  {
     "id": "qz_kWk2clkM",
     "title": "Must Have Love [Brown Eyed Girls · SG Wannabe] / 스텔라이브 [STELLIVE] cover",
     "memberSlug": "stellive",
@@ -236,7 +249,7 @@
     "kind": "original",
     "platform": "spotify",
     "href": "https://open.spotify.com/track/3WW1T1etfqZN7TkhdUIycw",
-    "thumb": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02a6afe798962b496d2a52fe9a",
+    "thumb": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02a6afe798962b496d2a52fe9a",
     "date": "11월 20일",
     "createdAt": "2026-11-20T00:00:00Z"
   },
@@ -440,7 +453,7 @@
     "kind": "original",
     "platform": "spotify",
     "href": "https://open.spotify.com/track/4jX7gGAkZk0WsvOjzMo5Ei",
-    "thumb": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02f6e2bc933a07c295342f802e",
+    "thumb": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02f6e2bc933a07c295342f802e",
     "date": "7월 27일",
     "createdAt": "2026-07-27T00:00:00Z"
   },
@@ -572,7 +585,7 @@
     "kind": "original",
     "platform": "spotify",
     "href": "https://open.spotify.com/track/0YM5UPhJY6qR79RNQ0UbnO",
-    "thumb": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02ad6fc290a66a3a71cd8edaa2",
+    "thumb": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02ad6fc290a66a3a71cd8edaa2",
     "date": "7월 22일",
     "createdAt": "2025-07-22T00:00:00Z"
   },
@@ -583,7 +596,7 @@
     "kind": "original",
     "platform": "spotify",
     "href": "https://open.spotify.com/track/51dbr6aInTD6XgAkOmojzT",
-    "thumb": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02bbaced514e3e8ea59a2e6499",
+    "thumb": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02bbaced514e3e8ea59a2e6499",
     "date": "12월 11일",
     "createdAt": "2024-12-11T00:00:00Z"
   },
@@ -616,7 +629,7 @@
     "kind": "original",
     "platform": "spotify",
     "href": "https://open.spotify.com/track/40naHpGJBr1C148Tgvg88J",
-    "thumb": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e029055d32c9068f701a724ae10",
+    "thumb": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e029055d32c9068f701a724ae10",
     "date": "9월 11일",
     "createdAt": "2024-09-11T00:00:00Z"
   },
@@ -627,7 +640,7 @@
     "kind": "original",
     "platform": "spotify",
     "href": "https://open.spotify.com/track/147qqTWXHU8va2JA5dlXgt",
-    "thumb": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0239b701d69189d8e15528063c",
+    "thumb": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0239b701d69189d8e15528063c",
     "date": "8월 24일",
     "createdAt": "2024-08-24T00:00:00Z"
   },
@@ -704,7 +717,7 @@
     "kind": "original",
     "platform": "spotify",
     "href": "https://open.spotify.com/track/3EU5QP69Gre9NfOakYMJvn",
-    "thumb": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e020d6f5602730a96c46d555d62",
+    "thumb": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e020d6f5602730a96c46d555d62",
     "date": "4월 21일",
     "createdAt": "2024-04-21T00:00:00Z"
   },
@@ -759,7 +772,7 @@
     "kind": "original",
     "platform": "spotify",
     "href": "https://open.spotify.com/track/2R4szKHlna6ZcCcA3jXLfv",
-    "thumb": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02984e3d4a3112b931cda78a15",
+    "thumb": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02984e3d4a3112b931cda78a15",
     "date": "11월 9일",
     "createdAt": "2023-11-09T00:00:00Z"
   },
