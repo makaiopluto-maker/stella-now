@@ -1,23 +1,23 @@
 {
   "yuni": {
-    "live": false,
-    "viewers": 0,
-    "openDate": null
+    "live": true,
+    "viewers": 3631,
+    "openDate": "2027-01-01 17:33:24"
   },
   "huya": {
-    "live": false,
-    "viewers": 0,
-    "openDate": null
+    "live": true,
+    "viewers": 2162,
+    "openDate": "2027-01-01 18:56:39"
   },
   "hina": {
-    "live": false,
-    "viewers": 0,
-    "openDate": null
+    "live": true,
+    "viewers": 3097,
+    "openDate": "2027-01-01 18:58:06"
   },
   "mashiro": {
-    "live": false,
-    "viewers": 0,
-    "openDate": null
+    "live": true,
+    "viewers": 3073,
+    "openDate": "2027-01-01 16:53:52"
   },
   "lize": {
     "live": false,
@@ -25,14 +25,14 @@
     "openDate": null
   },
   "tabi": {
-    "live": false,
-    "viewers": 0,
-    "openDate": null
+    "live": true,
+    "viewers": 4480,
+    "openDate": "2027-01-01 17:28:07"
   },
   "shibuki": {
-    "live": false,
-    "viewers": 0,
-    "openDate": null
+    "live": true,
+    "viewers": 4990,
+    "openDate": "2027-01-01 18:31:15"
   },
   "rin": {
     "live": false,
@@ -40,9 +40,9 @@
     "openDate": null
   },
   "nana": {
-    "live": false,
-    "viewers": 0,
-    "openDate": null
+    "live": true,
+    "viewers": 4401,
+    "openDate": "2027-01-01 16:59:39"
   },
   "riko": {
     "live": false,
@@ -55,9 +55,9 @@
     "openDate": null
   },
   "rang": {
-    "live": false,
-    "viewers": 0,
-    "openDate": null
+    "live": true,
+    "viewers": 3941,
+    "openDate": "2027-01-01 17:00:18"
   },
   "hiyori": {
     "live": false,
@@ -65,8 +65,8 @@
     "openDate": null
   },
   "mary": {
-    "live": false,
-    "viewers": 0,
-    "openDate": null
+    "live": true,
+    "viewers": 6011,
+    "openDate": "2027-01-01 17:52:15"
   }
 }
