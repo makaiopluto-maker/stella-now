@@ -302,20 +302,6 @@
     "videoUrl": "https://video.twimg.com/amplify_video/2136761023877255168/vid/avc1/1500x2000/E-UYDMoy27N2IKcK.mp4?tag=29"
   },
   {
-    "id": "2138897299032142285",
-    "platform": "x",
-    "fanart": true,
-    "memberSlug": "rin",
-    "author": "i_loxe_u",
-    "title": "#kumorinart ヤミタイガール https://t.co/R86Z053Lm0",
-    "href": "https://x.com/i_loxe_u/status/2138897299032142285",
-    "date": "1월 1일 16:17",
-    "createdAt": "2027-01-01T07:17:09.000Z",
-    "images": [
-      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-yDcaDdhCMA7XoQomeckXGdFuOnXRDf39klSZA8skeG-zQT6R4b-wS2WJYWbsIlGAW8tjSaD6yp36uKjUC-Ko64bEv5g2HSAFXKp7xVdDyyVOIGWYnC1ItihHcrLS31rhA4uweEj8JHGEqdprFJz24w=="
-    ]
-  },
-  {
     "id": "2138883733734436951",
     "platform": "x",
     "memberSlug": "nana",
@@ -2423,6 +2409,20 @@
     "replyTo": "petonaTsu"
   },
   {
+    "id": "2137130097178251280",
+    "platform": "x",
+    "fanart": true,
+    "memberSlug": "hiyori",
+    "author": "BanBae_",
+    "title": "#hiyoriart_ 또리!! ヾ(｀ε´)ﾉ https://t.co/JBiZGQOSPG",
+    "href": "https://x.com/BanBae_/status/2137130097178251280",
+    "date": "12월 27일 19:14",
+    "createdAt": "2026-12-27T10:14:55.000Z",
+    "images": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-ClS9aKE12sN9_wyVA2OtIla5SJ4RLNHQYrZ87_Xj1T2atZQMIanTfV6bcv48gA0Na6h10s10Hf4TqjDAuwj3Muyw2I3btuOVI_kSrhhYB-nylu8_g5IAkwa13vWd72MAey9MW9eX6S16IvqhxXI-IQ=="
+    ]
+  },
+  {
     "id": "2136652562065731775",
     "platform": "x",
     "fanart": true,
@@ -2722,6 +2722,22 @@
     "createdAt": "2026-12-24T06:08:50.000Z",
     "images": [
       "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-gF22Iy1NXzoJxKdRpPgogyNQ40QQq_gTexh0Y4abSy1aTE4591plfXfnDOS6rSBcVL5GMeKHRqG3PJ7cCwSPyo0V2SfZmQSfnu9d2zOg_YJAHgrVxAyEpe7FIot3-2ZbRKjSy0NHzlQ6WYUIOEhaCA=="
+    ]
+  },
+  {
+    "id": "2135723636854251591",
+    "platform": "x",
+    "fanart": true,
+    "memberSlug": "shibuki",
+    "author": "sumi404_zzz",
+    "title": "キツネ 🦊 #shibuki_art https://t.co/NI5188hUy4",
+    "href": "https://x.com/sumi404_zzz/status/2135723636854251591",
+    "date": "12월 23일 22:06",
+    "createdAt": "2026-12-23T13:06:09.000Z",
+    "images": [
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-ZjdXsCuazaPveFJXFqr6lRAkifLVGAUuWCQuWfPR7rfDAsxJqlUzu66C1W4FxgMisTTKjtcobtgLoWzdHkuOkFi8baXWSqUPnBqzdxUlfg6FQXY0_hOovggiLb9Ucut33UIqYFi6DyR6Lm15-mN1Xg==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-QUIRvU6eeXuYomUnAppldnxooLz3KXi7PsWkIDMb1L4HkZpnUUaAE3wHYgFjNg9NWQ-kafC0Zsf290Mq2_2linxa92430V2mOEZTYGucRUCICUIZKE7pSpJdt8vJSuyMkRCWBx7uAdZfZi0UmeNJYQ==",
+      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-umfYhVIgHIbBkH4DSHN0oZQky3rwZS9MNy7_WIN6Sjss6P-KuRTowqXn_plprfUhudJb09cM2nh9wlzD8bvRCo4f7RaeVoZWW3LFtry9v1FxZdghlIG6zBxwfhrjHh0jK8CIqz6aFOsw2JbWaVe2oA=="
     ]
   },
   {
@@ -4223,21 +4239,6 @@
     "createdAt": "2026-11-07T13:37:21.000Z",
     "images": [
       "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-GWrJShzDhfdjBnrlIP5kaehdHsCeuH503qEEgFxkSzUQ0UiABA-BJssIapXw88REnKwLCK4mGCNLbJJCEGcDGroULxNZ8L47QAkap0srvuksKS8aXoWCAXq-n6JSevK8u8l1FJFR1qxbNTWhbjizlg=="
-    ]
-  },
-  {
-    "id": "2118679158922658286",
-    "platform": "x",
-    "fanart": true,
-    "memberSlug": "rang",
-    "author": "yugillowbody",
-    "title": "恋の始まりさ bunny girl 誰かを穿って #Rangart_ https://t.co/6UFN2AiO64",
-    "href": "https://x.com/yugillowbody/status/2118679158922658286",
-    "date": "11월 6일 21:17",
-    "createdAt": "2026-11-06T12:17:29.000Z",
-    "images": [
-      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne-hqHaXfjHDxJVeX-yaADknB5mr8XQqeb3TZp2NGmg9Of5x6MbqMu6qiaXlWUqOxcktBgz1iSllQSHBIUu_OBBLrbNFQ9o5c_4JSxJMWdwvPnKxU02vunuDvazxePq_Dbxk5Mg_CySM0Tb09gKSw6auw==",
-      "https://rts-pctr.c.yimg.jp/BgIFgYJGVIVv8u0nVJvw8B2FauAYMF4jOP5zFJAV4i6hjVpND1OjWZ7RVcmujne--BSAUozUQzVARbTNRFFEjjY4J3T8ZSM0g6AGrA3r6__QKboQXfJ-1QA1UWqGIt4T518RiTUMyuYvZI0qIsupA7w02UlCvE-oKpvu49DhnkkdArgfCtV8YKa9pYyVm4_GVeeRqnvBGGbDU73A1Abe2A=="
     ]
   },
   {
